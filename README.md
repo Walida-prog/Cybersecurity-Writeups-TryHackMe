@@ -1,4 +1,4 @@
-# 🔐 TryHackMe Writeups | Dida’s Cybersecurity Journey
+# 🔐 Cybersecurity Writeups – TryHackMe
 
 Welcome to my cybersecurity learning journey through TryHackMe 🚀
 This repository contains structured writeups of rooms I solved, focusing on practical skills and real-world techniques.
